@@ -3,10 +3,7 @@ Here you will find documentation for all of the Argon's settings, commands as we
 
 ## Wiki Map
 * **Getting Started**
-  * Roblox plugin installation
-  * VSC extension installation
-
-* **Basics**
+  * Installation
   * Roblox plugin explained
   * VSC extension explained
   * Setting up the project
