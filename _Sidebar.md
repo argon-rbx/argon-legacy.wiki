@@ -10,4 +10,4 @@
   * [Managing instances](https://github.com/DervexHero/Argon/wiki/Managing-Instances)
   * [Syncing code](https://github.com/DervexHero/Argon/wiki/Syncing-Code)
   * [Project Porting](https://github.com/DervexHero/Argon/wiki/Porting-Projects)
-  * Filtering options
+  * [Filtering options](https://github.com/DervexHero/Argon/wiki/Filtering-Options)
