@@ -5,7 +5,7 @@ Here you will find documentation for all of the Argon's settings, commands as we
 * **Getting Started**
   * [Installation](https://github.com/DervexHero/Argon/wiki/Installation)
   * [Roblox plugin explained](https://github.com/DervexHero/Argon/wiki/Roblox-plugin-explained)
-  * VSC extension explained
+  * [VSC extension explained](https://github.com/DervexHero/Argon/wiki/VSC-extension-explained)
   * Setting up the project
 
 * **Usage**
