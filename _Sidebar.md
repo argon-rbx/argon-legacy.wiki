@@ -7,7 +7,7 @@
   * [Setting up the project](https://github.com/DervexHero/Argon/wiki/Setting-Up-The-Project)
 
 * **Usage**
-  * Managing instances
+  * [Managing instances](https://github.com/DervexHero/Argon/wiki/Managing-Instances)
   * Syncing code
   * Porting to VSC
   * Porting to Roblox Studio
