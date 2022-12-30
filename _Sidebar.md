@@ -1,4 +1,4 @@
-## [Home](https://github.com/DervexHero/Argon/wiki)
+# [Home](https://github.com/DervexHero/Argon/wiki)
 
 * **Getting Started**
   * [Installation](https://github.com/DervexHero/Argon/wiki/Installation)
