@@ -34,6 +34,8 @@ Changes class filtering mode and which classes should be filtered. This setting 
 List of Roblox Studio directories that should be synced and ported to VSC. This setting only affects [Port to VS Code](#Port-to-VS-Code) and [Two-Way Sync](#Two-Way-Sync) behaviour. This setting is ignored when syncing or porting from VSC to Studio.
 > [Default: `ReplicatedFirst`, `ReplicatedStorage`, `ServerScriptService`, `ServerStorage`, `StarterGui`, `StarterPack`, `StarterPlayer`]
 
+***
+
 # Tools
 
 ## Port to VS Code
