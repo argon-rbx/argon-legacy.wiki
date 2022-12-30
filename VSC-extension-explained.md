@@ -1,0 +1,80 @@
+# Menu
+#### To open menu press <kbd>F1</kbd>, type "open menu" and select "Argon: Open Menu".
+
+## Run/Stop Argon
+This option starts and stops local server. If you have [Auto Run](#Extension--Auto-Run) setting enabled you will never need to use this.
+
+## Open Argon Settings
+This option shows you all available extension [Settings](#Settings).
+
+## Execute Snippet
+This option executes current selection or whole file inside Roblox Studio's command bar. This action is bound to <kbd>F6</kbd> key. You can disable auto window switching using [Snippet Execution Mode](#Extension--Snippet-Execution-Mode) setting.
+
+## Start Debugging
+Switches window to Roblox Studio and starts playtest in client or server mode. This action is bound to <kbd>F5</kbd> - client and <kbd>F8</kbd> - server.
+
+## Launch Roblox Studio
+Opens new Roblox Studio instances. This option can be executed automatically when opening VSC using with [Auto Launch Studio](#Extension--Auto-Launch-Studio) setting.
+
+***
+
+# Settings
+
+## Directories > Compatibility mode
+Enables support for external tooling (uses Rojo namespace). Changes `.source` files to `init` and `.properties` files to `init.meta`.
+> [Default: disabled]
+
+## Directories > Extension
+Changes default file extension (.lua or .luau) for scripts. Used only in [Port to VS Code](https://github.com/DervexHero/Argon/wiki/Roblox-plugin-explained#port-to-vs-code) tool.
+> [Default: .lua]
+
+## Directories > Root Folder
+Changes name of the root folder which contains whole project.
+> [Default: src]
+
+## Extension > Auto Launch Studio
+If enabled Roblox Studio will launch automatically only if there is no other Roblox studio instance running.
+> [Default: disabled]
+
+## Extension > Auto Run
+If enabled extension will automatically run and start local server.
+> [Default: enabled]
+
+## Extension > Auto Setup
+If enabled Argon will create [Root Folder](#Directories--Root-Folder) and [Project File](#Project-File) automatically.
+> [Default: enabled]
+
+## Extension > Hide Notifications
+Hides notifications in the bottom right corner.
+> [Default: disabled]
+
+## Extension > Open In Preview
+If enabled scripts will be opened in preview mode (temporarily open, if you open other script previous one will close). This setting only affects [Only Code Mode](https://github.com/DervexHero/Argon/wiki/Roblox-plugin-explained#only-code-mode).
+> [Default: enabled]
+
+## Extension > Snippet Execution Mode
+If enabled Argon will switch window to Roblox Studio before executing snippet.
+> [Default: enabled]
+
+## Server > Host
+The host that server should be running on.
+> [Default: localhost]
+
+## Server > Port
+The port that server should be running on.
+> [Default: 8000]
+
+***
+
+# Stats Bar Icons
+Argon displays current connection status in the bottom left corner, and there is meaning of every icon:\
+![image](https://user-images.githubusercontent.com/78505208/210089246-8cd16df0-0be1-41a7-bae5-b64e12302644.png) - Argon is enabled, server is NOT running\
+![image](https://user-images.githubusercontent.com/78505208/210089311-b3a89e55-258c-41e1-9a90-bb352133f77b.png) - Argon is enabled, server is running, client is NOT connected\
+![3](https://user-images.githubusercontent.com/78505208/210089328-855f02fe-596a-49fe-903f-bb07fd2c5dd6.png) - Argon is enabled, server is running, client is connected
+
+***
+
+# Project File
+Argon uses `default.project.json` to support external tooling such as Roblox LSP. There are two variables that are customizable:
+* "name" - changes name of the project. By default Argon uses Roblox place name but if change "Argon" to something different it will be used instead.
+* "directory" - changes path to the [Root Folder](#Directories--Root-Folder). Let's say that it is path to the root folder (relatively from workspace) - `test\plugin\src`, then your directory value should look like: `test\\plugin`, do NOT include `src`! This variable does not exist by default so you have to add one by yourself.
