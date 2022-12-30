@@ -25,13 +25,13 @@ Required to use Argon as source control tool. If enabled all instance properties
 > [Default: disabled]
 
 ## Class Filtering
-Changes class filtering mode and which classes should be filtered. This setting only affects [Port to VS Code](#Port-to-VS-Code) behaviour. This setting is ignored when syncing or porting from VSC to Studio.
+Changes class filtering mode and which classes should be filtered. This setting only affects [Port to VS Code](#Port-to-VS-Code) behaviour. This setting is ignored when syncing or using [Port to Roblox](#Port-to-Roblox).
 * Ignore - all instances are ported, except those with selected classes
 * Allow - only instances with selected classes are ported
 > [Default: Ignore, empty]
 
 ## Synced Directories
-List of Roblox Studio directories that should be synced and ported to VSC. This setting only affects [Port to VS Code](#Port-to-VS-Code) and [Two-Way Sync](#Two-Way-Sync) behaviour. This setting is ignored when syncing or porting from VSC to Studio.
+List of Roblox Studio directories that should be synced and ported to VSC. This setting only affects [Port to VS Code](#Port-to-VS-Code) and [Two-Way Sync](#Two-Way-Sync) behaviour. This setting is ignored when syncing or using [Port to Roblox](#Port-to-Roblox).
 > [Default: `ReplicatedFirst`, `ReplicatedStorage`, `ServerScriptService`, `ServerStorage`, `StarterGui`, `StarterPack`, `StarterPlayer`]
 
 ***
