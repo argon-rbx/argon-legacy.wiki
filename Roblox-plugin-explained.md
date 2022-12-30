@@ -43,3 +43,10 @@ Ports selected directories to VSC workspace using various filters. Affected by [
 
 ## Port to Roblox
 Ports whole VSC project to Roblox Studio. Ignores all plugin settings.
+
+***
+
+# Status Icon
+Argon displays current connection status on the plugin icon:\
+![image](https://user-images.githubusercontent.com/78505208/210091812-af9bdbc7-a010-4da3-87b4-ab989366af45.png) - Argon is disconnected\
+![image](https://user-images.githubusercontent.com/78505208/210091825-ac8d1fc9-e61d-4dcf-b292-e81be3dfcb87.png) - Argon is connected
