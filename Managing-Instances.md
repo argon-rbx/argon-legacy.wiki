@@ -5,11 +5,12 @@ Argon will recognize and properly sync following file actions:
 * Renaming
 * Changing directory
 * Changing script type
+* Changing instance class
 * Changing properties
-* Updating source
+* Updating file source
 
-# Defining Script Type
-To properly create script you need to follow this schema:
+# Creating Scripts
+To create script with no children simply create file using right click -> New File. To create script with children create folder and name it same as the main script. Then add create .source script - this one will contain code for the main script. And then to the same folder add rest of your regular scripts. To properly create scripts you need to follow this schema:
 | Type   | Regular Script  | Script With Children | Script With Children, [Compatibility Mode](https://github.com/DervexHero/Argon/wiki/VSC-Extension-Explained#directories--compatibility-mode) |
 |--------|-----------------|----------------------|-----------------|
 | Module | name.lua        | .source.lua          | init.lua        |
@@ -17,14 +18,40 @@ To properly create script you need to follow this schema:
 | Local  | name.client.lua | .source.client.lua   | init.client.lua |
 > .lua or .luau - both file extensions are supported
 
+### Examples:
+* Local script named "GuiHandler" inside `game.StarterGui`:
+```
+src
+│
+└── StarterGui
+    │
+    └── GuiHandler.client.lua
+```
+
+* Script named "GameController" inside `game.ServerScriptService` containing module script named "EventListener":
+```
+src
+│
+└── ServerScriptService
+    │
+    └── GameController
+        |
+        ├── .source.server.lua
+        |
+        └── EventListener.lua
+```
+
+# Creating Instances
+To create new instance simply create new folder and name it however you want. In Roblox Studio it will create as folder, to change instance class follow steps below.
+
 # Creating .Properties File
-This is a JSON file containing instance properties and class, which is should be created following this schema:
+This is a JSON file containing instance properties and its class (this file is not required for Argon to work properly). It should be created following this schema:
 | Default          | [Compatibility Mode](https://github.com/DervexHero/Argon/wiki/VSC-Extension-Explained#directories--compatibility-mode) |
 |------------------|----------------|
 | .properties.json | init.meta.json |
 
 # Setting Instance Class
-Simply add `Class` variable to [.Properties](#Creating-Properties-File) file and set it to desired class name. Example:
+To set instance class simply add `Class` variable to [.properties](#Creating-Properties-File) file and set it to desired class name. Example:
 ```json
 {
     "Class": "Frame"
@@ -32,7 +59,7 @@ Simply add `Class` variable to [.Properties](#Creating-Properties-File) file and
 ```
 
 # Adding Instance Properties
-Simply add your properties names as variables in [.Properties](#Creating-Properties-File) file and set their values. Example:
+To modify instance properties simply add your properties names as variables in [.properties](#Creating-Properties-File) file and set their values. Example:
 ```json
 {
     "Class": "TextLabel",
