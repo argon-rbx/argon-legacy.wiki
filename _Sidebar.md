@@ -2,7 +2,7 @@
 
 * **Getting Started**
   * [Installation](https://github.com/DervexHero/Argon/wiki/Installation)
-  * Roblox plugin explained
+  * [Roblox plugin explained](https://github.com/DervexHero/Argon/wiki/Roblox-plugin-explained)
   * VSC extension explained
   * Setting up the project
 
