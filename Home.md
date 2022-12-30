@@ -3,7 +3,7 @@ Here you will find documentation for all of the Argon's settings, commands as we
 
 ## Wiki Map
 * **Getting Started**
-  * Installation
+  * [Installation](https://github.com/DervexHero/Argon/wiki/Installation)
   * Roblox plugin explained
   * VSC extension explained
   * Setting up the project
