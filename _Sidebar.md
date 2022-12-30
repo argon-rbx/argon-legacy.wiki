@@ -8,7 +8,7 @@
 
 * **Usage**
   * [Managing instances](https://github.com/DervexHero/Argon/wiki/Managing-Instances)
-  * Syncing code
+  * [Syncing code](https://github.com/DervexHero/Argon/wiki/Syncing-Code)
   * Porting to VSC
   * Porting to Roblox Studio
   * Filtering options
