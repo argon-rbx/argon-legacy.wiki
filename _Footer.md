@@ -1,1 +1,0 @@
-![Argon logo and name](https://raw.githubusercontent.com/DervexHero/Argon/release/VSC%20Extension/assets/LogoName.png 'Argon')
