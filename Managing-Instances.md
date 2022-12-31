@@ -83,3 +83,11 @@ To modify instance properties simply add your properties names as variables in [
     "ZIndex": 5
 }
 ```
+There is no [.properties](#Creating-Properties-File) file for scripts thus if you want to disable a script add `--disable` flag at the very beginning of your code. Example:
+```lua
+--disable
+local ReplicatedStorage = game:GetService('ReplicatedStorage')
+local Players = game:GetService('Players')
+
+print('someStuff')
+```
