@@ -75,6 +75,18 @@ Argon displays current connection status in the bottom left corner, and there is
 ***
 
 # Project File
-Argon uses `default.project.json` to support external tooling such as Roblox LSP. There are two variables that are customizable:
-* "name" - changes name of the project. By default Argon uses Roblox place name but if change "Argon" to something different it will be used instead.
-* "directory" - changes path to the [Root Folder](#Directories--Root-Folder). Let's say that it is path to the root folder (relatively from workspace) - `test\plugin\src`, then your directory value should look like: `test\\plugin`, do NOT include `src`! This variable does not exist by default so you have to add one by yourself.
+Argon uses `.argon.project.json` to support external tooling such as Roblox LSP. There are two variables that are customizable:
+* "name" - changes name of the project and dynamic title on plugin header. By default Argon uses VSC workspace name but if you change "Argon" to something different it will be used instead.
+* "tree" - changes paths to the user-specified services/instances. Let's say you want redirect folder `Packages` inside `ReplicatedStorage` to your VSC workspace folder (not inside `src` folder). Then your project file would look like this:
+```json
+{
+    "tree": {
+        "ReplicatedStorage": {
+            "$path": "src/ReplicatedStorage",
+            "Packages": {
+                "$path": "Packages"
+            }
+        }
+    }
+}
+```
