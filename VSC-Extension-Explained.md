@@ -56,6 +56,10 @@ Hides notifications in the bottom right corner.
 If enabled scripts will be opened in preview mode (temporarily open, if you open other script previous one will close). This setting only affects [Only Code Mode](https://github.com/DervexHero/Argon/wiki/Roblox-plugin-explained#only-code-mode).
 > [Default: enabled]
 
+## Extension > Remove Studio Icon
+Every time VSC is opened or closed Argon will try to remove Roblox Studio desktop shortcut that gets created automatically every Roblox update.
+> [Default: disabled]
+
 ## Extension > Snippet Execution Mode
 If enabled Argon will switch window to Roblox Studio before executing snippet.
 > [Default: enabled]
