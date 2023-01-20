@@ -1,6 +1,6 @@
 # Visual Studio Code
 1. Create new folder - there will be stored you project
-2. Open it by right-clicking -> "Open with Code" or inside VSC by pressing File -> Open Folder
+2. Open it by right-clicking -> `Open with Code` or inside VSC by pressing `File` -> `Open Folder`
 3. Start Argon by pressing <kbd>F1</kbd> -> `Argon: Open Menu` *(after initial project setup Argon will start automatically)*
 4. If you didn't change any extension settings you are good to go. If you did, follow these steps:
    * If you disabled [Auto Run](https://github.com/DervexHero/Argon/wiki/VSC-extension-explained#extension--auto-run) setting run local server by pressing <kbd>F1</kbd> -> `Argon: Open Menu` -> `Run Argon`
