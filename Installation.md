@@ -9,7 +9,7 @@
 # Visual Studio Code extension
 1. Inside VSC open extensions tab:\
 ![Zrzut ekranu_20221230_012322](https://user-images.githubusercontent.com/78505208/210023326-3207e0b7-1dd1-46db-952d-cd8e1fb3f030.png)
-2. Search for "Argon" and select this extension:\
+2. Search for `Argon` and select this extension:\
 ![Zrzut ekranu_20221230_012524](https://user-images.githubusercontent.com/78505208/210023398-4de1d4b7-0b2d-4c2e-bfc7-ff6fd8d01573.png)
 3. Install extension with this button:\
 ![Zrzut ekranu_20221230_012652](https://user-images.githubusercontent.com/78505208/210023452-8a5c2ecf-076d-4046-adc9-dd98fc464f13.png)
