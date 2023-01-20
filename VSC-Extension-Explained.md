@@ -1,5 +1,5 @@
 # Menu
-To open menu press <kbd>F1</kbd>, start typing `open menu` and select `Argon: Open Menu`.
+#### To open menu press <kbd>F1</kbd>, start typing `open menu` and select `Argon: Open Menu`.
 
 ## Run/Stop Argon
 This option starts and stops local server. If you have [Auto Run](#Extension--Auto-Run) setting enabled you will never need to use this.
@@ -11,7 +11,7 @@ This option shows you all available extension [Settings](#Settings).
 This option executes current selection or whole file inside Roblox Studio's command bar. This action is bound to <kbd>F6</kbd> key. You can disable auto window switching using [Snippet Execution Mode](#Extension--Snippet-Execution-Mode) setting.
 
 ## Start Debugging
-Switches window to Roblox Studio and starts playtest in client or server mode. This action is bound to <kbd>F5</kbd> - client and <kbd>F8</kbd> - server.
+Switches window to Roblox Studio and starts playtest in client, server or multi-client mode. These actions are bound to <kbd>F5</kbd>, <kbd>F8</kbd> and <kbd>F7</kbd> keys.
 
 ## Launch Roblox Studio
 Opens new Roblox Studio instances. This option can be executed automatically when opening VSC using with [Auto Launch Studio](#Extension--Auto-Launch-Studio) setting.
@@ -98,3 +98,9 @@ Argon uses `.argon.project.json` *(or `default.project.json` in [Compatibility M
     }
 }
 ```
+
+***
+
+# Custom File Icon Theme
+Argon comes with custom file icon theme that matches Roblox's icons, you can enable it by pressing: <kbd>F1</kbd> -> `Preferences: File Icon Theme` -> `Argon`. Here is how it looks:
+![image](https://user-images.githubusercontent.com/78505208/213787027-152300fd-7d6f-4a4e-b910-ac3069c477be.png)
