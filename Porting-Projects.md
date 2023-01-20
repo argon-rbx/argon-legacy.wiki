@@ -1,5 +1,5 @@
 # From Roblox Studio to Visual Studio Code
-To start porting go to Tools -> [Port to VS Code](https://github.com/DervexHero/Argon/wiki/Roblox-Plugin-Explained#port-to-vs-code) (Roblox plugin). Behaviour of this action can be controlled by following settings:
+To start porting go to `Tools` -> [Port to VS Code](https://github.com/DervexHero/Argon/wiki/Roblox-Plugin-Explained#port-to-vs-code) (Roblox plugin). Behaviour of this action can be controlled by following settings:
 ### [Only Code Mode](https://github.com/DervexHero/Argon/wiki/Roblox-Plugin-Explained#Only-Code-Mode)
 Changes whether every instance or only script instances, instances containing other script instances should be ported.
 
@@ -17,4 +17,4 @@ Only instances from selected directories will be synced.
 ***
 
 # From Visual Studio Code to Roblox Studio
-To start porting go to Tools -> [Port to Roblox](https://github.com/DervexHero/Argon/wiki/Roblox-Plugin-Explained#port-to-roblox) (Roblox plugin). In this case everything is ported and every filter is ignored.
+To start porting go to `Tools` -> [Port to Roblox](https://github.com/DervexHero/Argon/wiki/Roblox-Plugin-Explained#port-to-roblox) (Roblox plugin). In this case everything is ported and every filter is ignored.
