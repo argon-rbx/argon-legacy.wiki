@@ -1,5 +1,5 @@
 # Menu
-#### To open menu press <kbd>F1</kbd>, type "open menu" and select "Argon: Open Menu".
+To open menu press <kbd>F1</kbd>, start typing `open menu` and select `Argon: Open Menu`.
 
 ## Run/Stop Argon
 This option starts and stops local server. If you have [Auto Run](#Extension--Auto-Run) setting enabled you will never need to use this.
@@ -84,7 +84,7 @@ Argon displays current connection status in the bottom left corner, and there is
 
 # Project File
 Argon uses `.argon.project.json` (or `default.project.json` in [Compatibility Mode](#Directories--Compatibility-Mode)) to support external tooling such as Roblox LSP. Prefix of this file can be customized with [Project File](#Directories--Project-File) setting. There are two variables that are customizable:
-* **name** - changes name of the project and dynamic title on plugin header. By default Argon uses VSC workspace name but if you change "Argon" to something different it will be used instead.
+* **name** - changes name of the project and dynamic title on plugin header. By default Argon uses VSC workspace name but if you change `Argon` to something different it will be used instead.
 * **tree** - changes paths to the user-specified services/instances. Let's say you want redirect folder `Packages` inside `ReplicatedStorage` to your VSC workspace folder (not inside `src` folder). Then your project file would look like this:
 ```json
 {
