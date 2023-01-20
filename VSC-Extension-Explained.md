@@ -103,4 +103,5 @@ Argon uses `.argon.project.json` *(or `default.project.json` in [Compatibility M
 
 # Custom File Icon Theme
 Argon comes with custom file icon theme that matches Roblox's icons, you can enable it by pressing: <kbd>F1</kbd> -> `Preferences: File Icon Theme` -> `Argon`. Here is how it looks:
+
 ![image](https://user-images.githubusercontent.com/78505208/213787027-152300fd-7d6f-4a4e-b910-ac3069c477be.png)
