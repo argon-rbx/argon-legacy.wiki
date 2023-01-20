@@ -21,11 +21,11 @@ Opens new Roblox Studio instances. This option can be executed automatically whe
 # Settings
 
 ## Directories > Compatibility Mode
-Enables support for external tooling (uses Rojo namespace). Changes `.source` files to `init` and `.properties` files to `init.meta`.
+Enables support for external tooling *(uses Rojo namespace)*. Changes `.source` files to `init` and `.properties` files to `init.meta`.
 > [Default: disabled]
 
 ## Directories > Extension
-Changes default file extension (.lua or .luau) for scripts. Used only in [Port to VS Code](https://github.com/DervexHero/Argon/wiki/Roblox-plugin-explained#port-to-vs-code) tool.
+Changes default file extension *(.lua or .luau)* for scripts. Used only in [Port to VS Code](https://github.com/DervexHero/Argon/wiki/Roblox-plugin-explained#port-to-vs-code) tool.
 > [Default: .lua]
 
 ## Directories > Project File
@@ -53,7 +53,7 @@ Hides notifications in the bottom right corner.
 > [Default: disabled]
 
 ## Extension > Open In Preview
-If enabled scripts will be opened in preview mode (temporarily open, if you open other script previous one will close). This setting only affects [Only Code Mode](https://github.com/DervexHero/Argon/wiki/Roblox-plugin-explained#only-code-mode).
+If enabled scripts will be opened in preview mode *(temporarily open, if you open other script previous one will close)*. This setting only affects [Only Code Mode](https://github.com/DervexHero/Argon/wiki/Roblox-plugin-explained#only-code-mode).
 > [Default: enabled]
 
 ## Extension > Remove Studio Icon
@@ -83,9 +83,9 @@ Argon displays current connection status in the bottom left corner, and there is
 ***
 
 # Project File
-Argon uses `.argon.project.json` (or `default.project.json` in [Compatibility Mode](#Directories--Compatibility-Mode)) to support external tooling such as Roblox LSP. Prefix of this file can be customized with [Project File](#Directories--Project-File) setting. There are two variables that are customizable:
+Argon uses `.argon.project.json` *(or `default.project.json` in [Compatibility Mode](#Directories--Compatibility-Mode))* to support external tooling such as Roblox LSP. Prefix of this file can be customized with [Project File](#Directories--Project-File) setting. There are two variables that are customizable:
 * **name** - changes name of the project and dynamic title on plugin header. By default Argon uses VSC workspace name but if you change `Argon` to something different it will be used instead.
-* **tree** - changes paths to the user-specified services/instances. Let's say you want redirect folder `Packages` inside `ReplicatedStorage` to your VSC workspace folder (not inside `src` folder). Then your project file would look like this:
+* **tree** - changes paths to the user-specified services/instances. Let's say you want redirect folder `Packages` inside `ReplicatedStorage` to your VSC workspace folder *(not inside `src` folder)*. Then your project file would look like this:
 ```json
 {
     "tree": {
