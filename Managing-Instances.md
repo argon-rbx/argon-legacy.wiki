@@ -12,7 +12,7 @@ Argon will recognize and properly sync following file actions:
 ***
 
 # Adding Services
-To sync more services such as: `Workspace`, `ReplicatedStorage`, `ServerScriptService`, inside [Root Folder](https://github.com/DervexHero/Argon/wiki/VSC-extension-explained#directories--root-folder) (`src` by default) create new folder with respective name. If you want services or subfolders to be in a different location, use [Project File](https://github.com/DervexHero/Argon/wiki/VSC-Extension-Explained#project-file).
+To sync more services such as: `Workspace`, `ReplicatedStorage`, `ServerScriptService`, inside [Root Folder](https://github.com/DervexHero/Argon/wiki/VSC-extension-explained#directories--root-folder) *(`src` by default)* create new folder with respective name. If you want services or subfolders to be in a different location, use [Project File](https://github.com/DervexHero/Argon/wiki/VSC-Extension-Explained#project-file).
 
 ***
 
@@ -56,7 +56,7 @@ To create new instance simply create new folder and name it however you want. In
 ***
 
 # Creating .Properties File
-This is a JSON file containing instance properties and its class (this file is not required for Argon to work properly). It should be created following this schema:
+This is a JSON file containing instance properties and its class *(this file is not required for Argon to work properly)*. It should be created following this schema:
 | Default          | [Compatibility Mode](https://github.com/DervexHero/Argon/wiki/VSC-Extension-Explained#directories--compatibility-mode) |
 |------------------|----------------|
 | .properties.json | init.meta.json |
