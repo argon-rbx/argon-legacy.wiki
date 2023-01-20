@@ -10,7 +10,7 @@ You can achieve this using [Class Filtering](https://github.com/DervexHero/Argon
 * **Ignore** - blacklist
 * **Allow** - whitelist
 
-and then enter the classes you want to be filtered inside text box (separated with commas).
+and then enter the classes you want to be filtered inside text box *(separated with commas)*.
 
 ## Enabling or Disabling Directories
 Achievable with [Synced Directories](https://github.com/DervexHero/Argon/wiki/Roblox-Plugin-Explained#synced-directories) option. Simply select directories you want to be ported using buttons. List of available directories:
