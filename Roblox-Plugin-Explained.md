@@ -1,7 +1,7 @@
 # Settings
 
 ## Auto Run
-If enabled every time you open new place Argon will start and try to connect to VSC extension automatically. This setting keeps previous window state (if Argon was minimized it will start minimized).
+If enabled every time you open new place Argon will start and try to connect to VSC extension automatically. This setting keeps previous window state *(if Argon was minimized it will start minimized)*.
 > [Default: enabled]
 
 ## Auto Reconnect
@@ -9,7 +9,7 @@ If enabled Argon will try to reconnect to VSC extension until it connects succes
 > [Default: enabled]
 
 ## Open In Editor
-Every time you open any script in Roblox Studio Argon will try to open it in VSC (must exist in VSC workspace). If script gets successfully opened in VSC it will be closed in Studio automatically.
+Every time you open any script in Roblox Studio Argon will try to open it in VSC *(must exist in VSC workspace)*. If script gets successfully opened in VSC it will be closed in Studio automatically.
 > [Default: enabled]
 
 ## Only Code Mode
