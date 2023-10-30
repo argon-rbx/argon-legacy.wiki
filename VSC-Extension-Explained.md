@@ -25,7 +25,7 @@ Enables support for external tooling *(uses Rojo namespace)*. Changes `.source` 
 > [Default: disabled]
 
 ## Directories > Extension
-Changes default file extension *(.lua or .luau)* for scripts. Used only in [Port to VS Code](https://github.com/DervexHero/Argon/wiki/Roblox-plugin-explained#port-to-vs-code) tool.
+Changes default file extension *(.lua or .luau)* for scripts. Used only in [Port to VS Code](https://github.com/argon-rbx/argon-legacy/wiki/Roblox-plugin-explained#port-to-vs-code) tool.
 > [Default: .lua]
 
 ## Directories > Project File
@@ -53,7 +53,7 @@ Hides notifications in the bottom right corner.
 > [Default: disabled]
 
 ## Extension > Open In Preview
-If enabled scripts will be opened in preview mode *(temporarily open, if you open other script previous one will close)*. This setting only affects [Only Code Mode](https://github.com/DervexHero/Argon/wiki/Roblox-plugin-explained#only-code-mode).
+If enabled scripts will be opened in preview mode *(temporarily open, if you open other script previous one will close)*. This setting only affects [Only Code Mode](https://github.com/argon-rbx/argon-legacy/wiki/Roblox-plugin-explained#only-code-mode).
 > [Default: enabled]
 
 ## Extension > Remove Studio Icon

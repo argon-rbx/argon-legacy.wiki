@@ -12,13 +12,13 @@ Argon will recognize and properly sync following file actions:
 ***
 
 # Adding Services
-To sync more services such as: `Workspace`, `ReplicatedStorage`, `ServerScriptService`, inside [Root Folder](https://github.com/DervexHero/Argon/wiki/VSC-extension-explained#directories--root-folder) *(`src` by default)* create new folder with respective name. If you want services or subfolders to be in a different location, use [Project File](https://github.com/DervexHero/Argon/wiki/VSC-Extension-Explained#project-file).
+To sync more services such as: `Workspace`, `ReplicatedStorage`, `ServerScriptService`, inside [Root Folder](https://github.com/argon-rbx/argon-legacy/wiki/VSC-extension-explained#directories--root-folder) *(`src` by default)* create new folder with respective name. If you want services or subfolders to be in a different location, use [Project File](https://github.com/argon-rbx/argon-legacy/wiki/VSC-Extension-Explained#project-file).
 
 ***
 
 # Creating Scripts
 To create script with no children simply create file using right click -> New File. To create script with children create folder and name it same as the main script. Then add create .source script - this one will contain code for the main script. And then to the same folder add rest of your regular scripts. To properly create scripts you need to follow this schema:
-| Type   | Regular Script  | Script With Children | Script With Children, [Compatibility Mode](https://github.com/DervexHero/Argon/wiki/VSC-Extension-Explained#directories--compatibility-mode) |
+| Type   | Regular Script  | Script With Children | Script With Children, [Compatibility Mode](https://github.com/argon-rbx/argon-legacy/wiki/VSC-Extension-Explained#directories--compatibility-mode) |
 |--------|-----------------|----------------------|-----------------|
 | Module | name.lua        | .source.lua          | init.lua        |
 | Server | name.server.lua | .source.server.lua   | init.server.lua |
@@ -57,7 +57,7 @@ To create new instance simply create new folder and name it however you want. In
 
 # Creating .Properties File
 This is a JSON file containing instance properties and its class *(this file is not required for Argon to work properly)*. It should be created following this schema:
-| Default          | [Compatibility Mode](https://github.com/DervexHero/Argon/wiki/VSC-Extension-Explained#directories--compatibility-mode) |
+| Default          | [Compatibility Mode](https://github.com/argon-rbx/argon-legacy/wiki/VSC-Extension-Explained#directories--compatibility-mode) |
 |------------------|----------------|
 | .properties.json | init.meta.json |
 
